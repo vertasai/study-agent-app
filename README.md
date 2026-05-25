@@ -1,25 +1,30 @@
-Study Planner AI 📚
+# Study Planner AI 📚
+
 An intelligent study planning application powered by AI to help students optimize their learning journey.
 
-🚀 Features
-AI-Powered Study Plans - Generate personalized study schedules based on your goals and availability
-Smart Timer - Track study sessions with Pomodoro technique and focus scoring
-Progress Analytics - Visualize your study patterns with interactive charts and heatmaps
-Subject Management - Organize topics, set goals, and track progress
-AI Quiz Generator - Auto-generate quizzes from your notes
-Streak Tracking - Build consistent study habits with daily streak tracking
-Note Summarization - AI-powered summaries and key concept extraction
-🛠️ Tech Stack
-Frontend: Next.js 14 (App Router), TypeScript, Tailwind CSS
-UI Components: shadcn/ui, Recharts
-Backend: Next.js API Routes, Supabase
-Database: PostgreSQL (Supabase)
-Authentication: Supabase Auth
-AI: OpenAI GPT-4
-Storage: Supabase Storage
-📦 Installation
-Bash
+## 🚀 Features
 
+- **AI-Powered Study Plans** - Generate personalized study schedules based on your goals and availability
+- **Smart Timer** - Track study sessions with Pomodoro technique and focus scoring
+- **Progress Analytics** - Visualize your study patterns with interactive charts and heatmaps
+- **Subject Management** - Organize topics, set goals, and track progress
+- **AI Quiz Generator** - Auto-generate quizzes from your notes
+- **Streak Tracking** - Build consistent study habits with daily streak tracking
+- **Note Summarization** - AI-powered summaries and key concept extraction
+
+## 🛠️ Tech Stack
+
+- **Frontend**: Next.js 14 (App Router), TypeScript, Tailwind CSS
+- **UI Components**: shadcn/ui, Recharts
+- **Backend**: Next.js API Routes, Supabase
+- **Database**: PostgreSQL (Supabase)
+- **Authentication**: Supabase Auth
+- **AI**: OpenAI GPT-4
+- **Storage**: Supabase Storage
+
+## 📦 Installation
+
+```bash
 # Clone the repository
 git clone https://github.com/yourusername/study-planner-ai.git
 cd study-planner-ai
@@ -96,7 +101,7 @@ Open a Pull Request
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 👨‍💻 Author
-Your Name - Apoorv Karanwal
+Apoorv Karanwal
 
 🙏 Acknowledgments
 Next.js
